@@ -1,0 +1,24 @@
+schema_version = "1.3"
+
+[task]
+name = "rl-practice/fulfillment-core"
+description = "Implement stateful inventory reservation, shipping, cancellation, returns, and stock receipts for a single-warehouse fulfillment service."
+authors = [{ name = "Nabil Baugher", email = "nabilbaugher@gmail.com" }]
+keywords = ["stateful", "inventory", "fulfillment", "verifier-practice"]
+
+[metadata]
+difficulty_explanation = "Medium: small code surface, but correctness depends on atomic multi-line validation, idempotency, lifecycle transitions, stock receipts, and state invariants across operation sequences."
+category = "practice"
+
+[verifier]
+timeout_sec = 120.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+cpus = 1
+memory_mb = 1024

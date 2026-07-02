@@ -1,0 +1,39 @@
+# Share only problem statements and starter scaffolds.
+# This repo contains local practice attempts, verifier work, logs, and solutions;
+# keep those private by default.
+
+# Ignore everything at the repository root by default.
+/*
+
+# Keep this policy file.
+!/.gitignore
+
+# Keep only the shareable mock drill traversable, then allowlist prompt/scaffold files.
+!/drills/
+/drills/*
+!/drills/mock-01/
+/drills/mock-01/*
+
+# Problem statements and task metadata.
+!/drills/mock-01/BRIEF.md
+!/drills/mock-01/instruction.md
+!/drills/mock-01/task.toml
+
+# Starter environment files needed to present the problem.
+!/drills/mock-01/environment/
+/drills/mock-01/environment/*
+!/drills/mock-01/environment/Dockerfile
+!/drills/mock-01/environment/*.py
+!/drills/mock-01/environment/*.json
+
+# Explicitly keep private/generated areas ignored even if new patterns are added.
+/drills/*/jobs/
+/drills/*/solution/
+/drills/*/tests/
+/drills/*/notes.md
+/drills/*/failure_modes.md
+/drills/*/redteam-prompts/
+**/__pycache__/
+**/.pytest_cache/
+.env
+.env.*
